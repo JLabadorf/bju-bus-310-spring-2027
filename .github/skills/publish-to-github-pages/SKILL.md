@@ -37,7 +37,7 @@ Open http://localhost:8000. Opening the HTML file directly (file://) will not lo
 
 ## Safety
 
-Never commit passwords, tokens, or `kaggle.json`. Before committing a dataset, read its license (the avocado data must not be reposted; `.gitignore` already blocks it).
+Never commit passwords, tokens, or `kaggle.json`. Before committing a dataset, read its license (if it does not allow reposting, keep it local and add its path to `.gitignore`; keep any attribution the license requires, such as the Bike Sharing data's credit to UCI).
 
 ## Course rules (always)
 

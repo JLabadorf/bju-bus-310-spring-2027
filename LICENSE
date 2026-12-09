@@ -39,4 +39,4 @@ stated in data/<dataset>/README.md and summarized in data/README.md:
   data/king-county-house-sales/    CC0 1.0
   data/telco-customer-churn/       Apache License 2.0 (IBM)
   data/demo-coffee-chain/          Synthetic, CC0 1.0 (made for this course)
-  data/avocado-prices/             Not included (download it yourself)
+  data/bike-sharing-demand/        CC0 on Kaggle; original UCI data CC BY 4.0 (credit Fanaee-T)

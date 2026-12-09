@@ -10,7 +10,7 @@ Goal: the student knows exactly what they loaded before anything else happens.
 
 ## Steps
 
-1. **Find the file and its README.** Course data lives in `data/<dataset>/` with a `README.md` (source, license, row/column counts, data dictionary). Read the README first. If the file is missing (for example `data/avocado-prices/`), tell the student to follow the README download steps; do not invent data.
+1. **Find the file and its README.** Course data lives in `data/<dataset>/` with a `README.md` (source, license, row/column counts, data dictionary). Read the README first. If a file is missing (for example, a final-project dataset kept out of git), tell the student to follow the README's download steps; do not invent data.
 2. **Pick the right reader.**
    - CSV: `pd.read_csv(path)`. If you get one column, the separator is wrong (the customer-personality file is tab-separated: `sep="\t"`).
    - Excel: `pd.read_excel(path)` (needs `openpyxl`).

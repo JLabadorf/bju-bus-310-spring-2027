@@ -31,7 +31,7 @@ The meanings below describe each column. They do not tell you about problems in 
 | Column | Type | Meaning |
 |---|---|---|
 | `Store` | int64 | Store number (1-45). |
-| `Date` | str | Week. Walmart: week start, written DD-MM-YYYY. Avocado: week ending date (YYYY-MM-DD). |
+| `Date` | str | Week start, written DD-MM-YYYY. |
 | `Weekly_Sales` | float64 | Store sales for the week, US$. |
 | `Holiday_Flag` | int64 | 1 if the week contains a major holiday (Super Bowl, Labor Day, Thanksgiving, Christmas), else 0. |
 | `Temperature` | float64 | Average temperature in the region that week, deg F. |

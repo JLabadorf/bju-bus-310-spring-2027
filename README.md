@@ -58,4 +58,4 @@ How to work with the AI agent:
 
 ## Licenses
 
-Code, site template, skills and docs: MIT (see `LICENSE`). **Data keeps its own license**, listed in each `data/<dataset>/README.md`. The Olist data is CC BY-NC-SA 4.0: non-commercial use only. The avocado data is not included because its license does not allow reposting; download it yourself (its README explains how).
+Code, site template, skills and docs: MIT (see `LICENSE`). **Data keeps its own license**, listed in each `data/<dataset>/README.md`. The Olist data is CC BY-NC-SA 4.0: non-commercial use only. The bike-sharing data is CC0 on Kaggle and CC BY 4.0 at its UCI source, so keep the credit to Hadi Fanaee-T and UCI on your Brief 7 page.

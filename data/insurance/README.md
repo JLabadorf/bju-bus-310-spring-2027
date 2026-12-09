@@ -35,5 +35,5 @@ The meanings below describe each column. They do not tell you about problems in 
 | `bmi` | float64 | Body mass index (kg/m^2). |
 | `children` | int64 | Number of children/dependents covered. |
 | `smoker` | str | yes or no. |
-| `region` | str | Region. Insurance: US region (northeast, northwest, southeast, southwest). Avocado: city, multi-state region, or TotalUS. |
+| `region` | str | US region (northeast, northwest, southeast, southwest). |
 | `charges` | float64 | Yearly medical costs billed by the insurer, in US$. |
