@@ -22,7 +22,7 @@ Project skills are in `.github/skills/`. Use the one that fits:
 | `load-and-check-kaggle-data` | Loading a dataset and checking shape, types and grain |
 | `data-quality-audit` | Missing values, duplicates, outliers, odd codes, and documenting cleaning decisions |
 | `pandas-merge-and-grain` | Joins, row-count checks, aggregating to the right level |
-| `run-hypothesis-test` | Choosing and running a test, checking assumptions, plain-language verdict |
+| `run-hypothesis-test` | Choosing and running a test (one-sample, Welch two-sample, ANOVA with Tukey, chi-squared), checking assumptions, plain-language verdict |
 | `run-regression` | Simple, multiple and logistic regression with diagnostics |
 | `precompute-results-json` | Writing results.json for a page or every dashboard setting |
 | `build-reactive-dashboard` | Controls that update charts, tables and verdicts on the static site |

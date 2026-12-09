@@ -5,7 +5,7 @@
  "entries": [
   {
    "id": "week-01",
-   "week": "Week 1 \u00b7 Jan 13\u201315",
+   "week": "Week 1 · Jan 13–15",
    "title": "Toolkit check and the Olist tables",
    "path": "week-01/"
   },
@@ -36,7 +36,7 @@
   {
    "id": "brief-05",
    "week": "Week 6",
-   "title": "Brief 5: Is the Budget Right? Testing Average Medical Charges Against $12,000",
+   "title": "Brief 5: Who Costs More? Comparing Medical Charges With t Tests and ANOVA",
    "path": "briefs/brief-05/"
   },
   {
@@ -65,20 +65,20 @@
   },
   {
    "id": "brief-10",
-   "week": "Week 13",
+   "week": "Week 12",
    "title": "Brief 10: Who Will Leave? Logistic Regression on Telco Churn",
    "path": "briefs/brief-10/"
   },
   {
    "id": "final-plan",
-   "week": "Checkpoints 1\u20132 \u00b7 Mar 2, Apr 6",
+   "week": "Checkpoints 1–2 · Mar 2, Apr 6",
    "title": "Final project plan: team, question, branches",
    "path": "final/plan.html",
    "static": true
   },
   {
    "id": "final",
-   "week": "Checkpoints 3\u20134 \u00b7 Apr 20, Apr 29 \u00b7 Final May 2",
+   "week": "Checkpoints 3–4 · Apr 20, Apr 29 · Final May 2",
    "title": "Final project dashboard",
    "path": "final/"
   }
