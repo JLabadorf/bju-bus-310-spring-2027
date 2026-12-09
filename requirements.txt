@@ -1,0 +1,8 @@
+# BUS 310 Spring 2027. Install with:  python -m pip install -r requirements.txt
+pandas>=2.2
+numpy>=1.26
+scipy>=1.12
+statsmodels>=0.14
+openpyxl>=3.1        # pd.read_excel for the Plato's Pizza workbook
+matplotlib>=3.8      # plots while you explore (the website draws its own charts)
+ipykernel>=6.29      # run notebooks in VS Code

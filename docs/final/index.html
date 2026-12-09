@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,">
+<title>Final project dashboard</title><link rel="stylesheet" href="../assets/site.css"></head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../index.html">BUS 310 Portfolio · <span data-site-owner>Your Name</span></a>
+  <nav><a href="../index.html">Home</a><a href="index.html">Final dashboard</a><a href="plan.html">Project plan</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="lead">Final project · team dashboard</p>
+  <h1 id="main-question">Loading…</h1>
+  <p id="demo-banner" class="notice" hidden>This skeleton runs on <strong>synthetic demo data</strong> (data/demo-coffee-chain). Your team replaces the data, the questions and the analyses in <code>analysis/final_build_results.py</code>, then re-runs it.</p>
+
+  <section class="card" aria-label="Controls for every branch">
+    <h2 style="margin-top:0">Controls</h2>
+    <div class="controls">
+      <label>Region <select id="ctl-region"></select></label>
+      <label>Drop extreme weeks: keep up to the <output id="out-trim"></output> percentile of sales
+        <input type="range" id="ctl-trim" min="0" step="1"></label>
+      <label>Confidence level <select id="ctl-conf"></select></label>
+    </div>
+    <p class="lead" id="sample-size" style="margin:0.6rem 0 0"></p>
+  </section>
+
+  <!-- ===== Branch 1 ===== -->
+  <section class="card" id="b1">
+    <h2 id="b1-title"></h2><p class="lead" id="b1-owner"></p>
+    <div class="cols">
+      <div><div id="b1-chart"></div></div>
+      <div>
+        <p class="verdict" id="b1-verdict"></p>
+        <div class="table-wrap"><table><tbody id="b1-table"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Branch 2 ===== -->
+  <section class="card" id="b2">
+    <h2 id="b2-title"></h2><p class="lead" id="b2-owner"></p>
+    <div class="controls"><label>What-if temperature: <output id="out-temp"></output> °F
+      <input type="range" id="ctl-temp" step="1"></label></div>
+    <div class="cols">
+      <div><div id="b2-chart"></div></div>
+      <div>
+        <p class="verdict" id="b2-verdict"></p>
+        <p id="b2-predict"></p>
+        <div class="table-wrap"><table><tbody id="b2-table"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Branch 3 ===== -->
+  <section class="card" id="b3">
+    <h2 id="b3-title"></h2><p class="lead" id="b3-owner"></p>
+    <div class="controls"><label>Weekly sales target: $<output id="out-target"></output>
+      <input type="range" id="ctl-target" min="0" step="1"></label></div>
+    <div class="cols">
+      <div><div id="b3-chart"></div></div>
+      <div>
+        <p class="verdict" id="b3-verdict"></p>
+        <div class="table-wrap"><table><tbody id="b3-table"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Answer to the main question</h2>
+    <div class="student"><p><em>STUDENT TEAM: tie the three branches together in plain words. Say what the evidence supports, what it does not, and what a manager should do. Association is not causation.</em></p></div>
+    <h3>Data, methods and AI use</h3>
+    <p>Data: <span id="dataset"></span>. All numbers come from <code>analysis/final_build_results.py</code>, which writes <code>docs/final/results.json</code>; this page only looks up the result that matches the controls (and computes the what-if prediction from the exported coefficients). AI use is disclosed in <code>AI_DISCLOSURE.md</code>.</p>
+  </section>
+</main>
+<footer class="site"><div class="wrap">Built for BUS 310 (Spring 2027). Static site on GitHub Pages: no server, no build step.</div></footer>
+<script src="../assets/charts.js"></script><script src="../assets/site.js"></script>
+<script src="dashboard.js"></script>
+<script>loadJSON("../site.json").then(s => document.querySelectorAll("[data-site-owner]").forEach(e => e.textContent = s.owner)).catch(() => {});</script>
+</body></html>

@@ -1,0 +1,86 @@
+{
+ "owner": "Your Name",
+ "course": "BUS 310 Business Intelligence & Statistics, Spring 2027",
+ "about": "Edit owner in docs/site.json. Each entry is one page on your site; add entries if you add pages.",
+ "entries": [
+  {
+   "id": "week-01",
+   "week": "Week 1 \u00b7 Jan 13\u201315",
+   "title": "Toolkit check and the Olist tables",
+   "path": "week-01/"
+  },
+  {
+   "id": "brief-01",
+   "week": "Week 2",
+   "title": "Brief 1: Joining Orders, Payments and Customers",
+   "path": "briefs/brief-01/"
+  },
+  {
+   "id": "brief-02",
+   "week": "Week 3",
+   "title": "Brief 2: Clean Before You Summarize: Customer Income and Campaign Response",
+   "path": "briefs/brief-02/"
+  },
+  {
+   "id": "brief-03",
+   "week": "Week 4",
+   "title": "Brief 3: Getting the Grain Right: Revenue per Order at Plato's Pizza",
+   "path": "briefs/brief-03/"
+  },
+  {
+   "id": "brief-04",
+   "week": "Week 5",
+   "title": "Brief 4: How Sure Are We? A 95% Interval for One Walmart Store",
+   "path": "briefs/brief-04/"
+  },
+  {
+   "id": "brief-05",
+   "week": "Week 6",
+   "title": "Brief 5: Is the Budget Right? Testing Average Medical Charges Against $12,000",
+   "path": "briefs/brief-05/"
+  },
+  {
+   "id": "brief-06",
+   "week": "Week 7",
+   "title": "Brief 6: Does Overtime Go With Leaving? A Chi-Squared Test on HR Data",
+   "path": "briefs/brief-06/"
+  },
+  {
+   "id": "brief-07",
+   "week": "Week 9",
+   "title": "Brief 7: Price and Volume: Correlation and Confounding in Avocado Sales",
+   "path": "briefs/brief-07/"
+  },
+  {
+   "id": "brief-08",
+   "week": "Week 10",
+   "title": "Brief 8: Freight Cost per Kilogram: Simple Regression on Olist Items",
+   "path": "briefs/brief-08/"
+  },
+  {
+   "id": "brief-09",
+   "week": "Week 11",
+   "title": "Brief 9: Holding Other Things Constant: House Prices in King County",
+   "path": "briefs/brief-09/"
+  },
+  {
+   "id": "brief-10",
+   "week": "Week 13",
+   "title": "Brief 10: Who Will Leave? Logistic Regression on Telco Churn",
+   "path": "briefs/brief-10/"
+  },
+  {
+   "id": "final-plan",
+   "week": "Checkpoints 1\u20132 \u00b7 Mar 2, Apr 6",
+   "title": "Final project plan: team, question, branches",
+   "path": "final/plan.html",
+   "static": true
+  },
+  {
+   "id": "final",
+   "week": "Checkpoints 3\u20134 \u00b7 Apr 20, Apr 29 \u00b7 Final May 2",
+   "title": "Final project dashboard",
+   "path": "final/"
+  }
+ ]
+}

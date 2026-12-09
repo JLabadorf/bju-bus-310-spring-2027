@@ -1,0 +1,61 @@
+/* Shared styles for your BUS 310 portfolio site. Neutral on purpose: make it yours. */
+:root {
+  --bg: #f6f7f9; --card: #ffffff; --ink: #1d2330; --muted: #5b6475; --line: #d9dde5;
+  --accent: #2457a6; --accent-soft: #e8effa; --good: #1d7a46; --warn: #9a5b00; --bad: #a12c2c;
+  --radius: 10px; --font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--bg); line-height: 1.5; }
+a { color: var(--accent); }
+header.site { background: var(--card); border-bottom: 1px solid var(--line); }
+header.site .wrap { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: baseline; justify-content: space-between; }
+header.site .brand { font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--ink); }
+header.site nav a { margin-right: 1rem; text-decoration: none; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 1rem 1.25rem; }
+main.wrap { padding-bottom: 3rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.25rem; margin: 2rem 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 1.2rem 0 0.4rem; }
+.lead { color: var(--muted); font-size: 1.05rem; margin-top: 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.25rem; margin: 0.75rem 0; }
+.grid { display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.entry { display: block; text-decoration: none; color: inherit; }
+.entry:hover { border-color: var(--accent); }
+.entry .week { color: var(--muted); font-size: 0.85rem; }
+.entry .title { font-weight: 650; margin: 0.2rem 0 0.5rem; }
+.pill { display: inline-block; font-size: 0.78rem; padding: 0.1rem 0.55rem; border-radius: 999px; background: #eceff4; color: var(--muted); }
+.pill.started { background: #fff3dc; color: var(--warn); }
+.pill.done { background: #e2f4e9; color: var(--good); }
+.metrics { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.metric { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.75rem 1rem; }
+.metric .label { color: var(--muted); font-size: 0.85rem; }
+.metric .value { font-size: 1.45rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.metric .note { color: var(--muted); font-size: 0.8rem; }
+table { border-collapse: collapse; width: 100%; background: var(--card); font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--line); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: #f0f2f6; font-weight: 600; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); margin: 0.5rem 0 1rem; }
+.notice { border-left: 4px solid var(--warn); background: #fff8ea; padding: 0.75rem 1rem; border-radius: 6px; }
+.notice.info { border-color: var(--accent); background: var(--accent-soft); }
+.student { border: 2px dashed var(--line); border-radius: var(--radius); padding: 0.75rem 1rem; background: var(--card); }
+.todo li { margin: 0.2rem 0; }
+.chart { width: 100%; height: auto; display: block; }
+.chart text { font-family: var(--font); font-size: 12px; fill: var(--muted); }
+.chart .axis { stroke: #9aa3b2; stroke-width: 1; }
+.chart .bar { fill: var(--accent); }
+.chart .bar.alt { fill: #8aa6d6; }
+.chart .err { stroke: var(--ink); stroke-width: 1.5; }
+.chart .dot { fill: var(--accent); fill-opacity: 0.45; }
+.chart .fit { stroke: var(--bad); stroke-width: 2.5; fill: none; }
+.chart .marker { fill: var(--bad); }
+.chart .lineplot { stroke: var(--accent); stroke-width: 2; fill: none; }
+.controls { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: end; }
+.controls label { display: flex; flex-direction: column; font-size: 0.85rem; color: var(--muted); gap: 0.25rem; }
+.controls select, .controls input[type=range] { font: inherit; min-width: 170px; }
+output { font-weight: 650; color: var(--ink); }
+.verdict { font-size: 1.05rem; padding: 0.75rem 1rem; border-radius: 8px; background: var(--accent-soft); }
+.verdict.yes { background: #e2f4e9; } .verdict.no { background: #f3f4f7; }
+.cols { display: grid; gap: 1rem; grid-template-columns: 1.2fr 1fr; }
+@media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
+footer.site { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); }
+code { background: #eef0f4; padding: 0.05rem 0.3rem; border-radius: 4px; }

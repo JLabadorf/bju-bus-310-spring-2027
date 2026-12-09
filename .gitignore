@@ -1,0 +1,18 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS / editor
+.DS_Store
+Thumbs.db
+# Secrets: never commit these
+kaggle.json
+.env
+*.pem
+# Data whose license does not allow reposting: download it yourself, keep it local
+data/avocado-prices/*
+!data/avocado-prices/README.md
+# Your own scratch downloads (check the license before committing anything from here)
+data/raw/

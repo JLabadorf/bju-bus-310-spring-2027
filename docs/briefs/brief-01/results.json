@@ -1,0 +1,12 @@
+{
+ "page": "briefs/brief-01",
+ "title": "Brief 1: Joining Orders, Payments and Customers",
+ "status": "placeholder",
+ "generated_by": "analysis/brief01_joins.py",
+ "generated_at": null,
+ "metrics": [],
+ "tables": [],
+ "charts": [],
+ "notes": [],
+ "todo": []
+}
